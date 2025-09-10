@@ -1,0 +1,351 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&family=Condiment&family=Poppins:wght@400;600&display=swap');
+
+.hero-sections {
+  position: relative;
+  padding: 100px 0 50px;
+  margin-top: -210px;
+  background-color: white !important;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  height: 115vh;
+}
+
+.hero-containers {
+  position: relative;
+  z-index: 2;
+  bottom: -45px;
+  box-shadow: #f5b618;
+}
+
+.hero-title {
+  font-size: 100px;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.learn-text {
+  font-family: 'Condiment', cursive;
+  color: #6c47ff;
+  font-size: 100px;
+  margin: 0 10px;
+}
+
+.play-text {
+  font-family: 'Condiment', cursive;
+  color: #f5b618;
+  font-size: 100px;
+  margin-left: 10px;
+}
+
+.and-space {
+  margin: 0 10px;
+  display: inline-block;
+}
+
+.hero-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.enroll-btns {
+  background-color: #6c47ff;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 40px;
+  border-radius: 999px;
+  border: none;
+  font-size: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.arrow-icon {
+  display: inline-block;
+  font-weight: bold;
+  background: white;
+  color: #6c47ff;
+  padding: 4px 10px;
+  border-radius: 50%;
+  font-size: 1rem;
+}
+
+.kids-img {
+  position: absolute;
+  bottom: -5%;
+  left: -110px;
+  width: 430px;
+  max-width: 100%;
+  border-radius: 0;
+  z-index: 1;
+}
+
+.paper-plane {
+  position: absolute;
+  top: 30%;
+  right: -3%;
+  width: 600px;
+  rotate: -20deg;
+  animation: fly 4s ease-in-out infinite;
+}
+
+.cloud {
+  position: absolute;
+  opacity: 0.8;
+}
+
+.cloud2 {
+  top: -8%;
+  left: 82%;
+  width: 260px;
+  z-index: 0;
+}
+
+.cloud3 {
+  top: 59%;
+  right: -3%;
+  width: 410px;
+  z-index: 0;
+}
+
+.cloud1 {
+  top: -8%;
+  left: -9%;
+  width: 310px;
+  z-index: 0;
+}
+
+@keyframes fly {
+  0% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-15px) rotate(5deg); }
+  100% { transform: translateY(0) rotate(0); }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .learn-text, .play-text {
+    font-size: 2.2rem;
+  }
+
+  .paper-plane {
+    width: 50px;
+  }
+
+  .kids-img {
+    width: 180px;
+  }
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&family=Condiment&family=Poppins:wght@400;600&display=swap');
+
+/* Global Styles */
+.hero-sections {
+  position: relative;
+  padding: 100px 0 50px;
+  margin-top: -210px;
+  background-color: white !important;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  height: 115vh;
+}
+
+.hero-containers {
+  position: relative;
+  bottom: -45px;
+  z-index: 2;
+  box-shadow: 0 4px 6px #ffffff;
+}
+
+/* Hero Titles */
+.hero-title {
+  font-size: 100px;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.learn-text,
+.play-text {
+  font-family: 'Condiment', cursive;
+  font-size: 100px;
+  margin: 0 10px;
+}
+
+.learn-text {
+  color: #6c47ff;
+}
+
+.play-text {
+  color: #f5b618;
+  margin-left: 10px;
+}
+
+.and-space {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+/* Button Styles */
+.enroll-btns {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #6c47ff;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 40px;
+  border: none;
+  border-radius: 999px;
+  font-size: 1.5rem;
+}
+
+.arrow-icon {
+  display: inline-block;
+  font-weight: bold;
+  background: white;
+  color: #6c47ff;
+  padding: 4px 10px;
+  border-radius: 50%;
+  font-size: 1rem;
+}
+
+/* Image Positions */
+.kids-img {
+  position: absolute;
+  bottom: -5%;
+  left: -110px;
+  width: 430px;
+  max-width: 100%;
+  border-radius: 0;
+  z-index: 1;
+}
+
+.paper-plane {
+  position: absolute;
+  top: 30%;
+  right: -3%;
+  width: 600px;
+  rotate: -20deg;
+  animation: fly 4s ease-in-out infinite;
+}
+
+/* Cloud Styles */
+.cloud {
+  position: absolute;
+  opacity: 0.8;
+  z-index: 0;
+  max-width: 100%;
+  height: auto;
+}
+
+.cloud1 {
+  top: 2%;
+  left: 2%;
+  width: 220px;
+}
+
+.cloud2 {
+  top: 5%;
+  right: 5%;
+  width: 180px;
+}
+
+.cloud3 {
+  bottom: 10%;
+  right: 2%;
+  width: 250px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .cloud1, .cloud2, .cloud3 {
+    width: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cloud1, .cloud2, .cloud3 {
+    width: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cloud1, .cloud2, .cloud3 {
+    width: 100px;
+  }
+}
+
+
+/* Animations */
+@keyframes fly {
+  0% {
+    transform: translateY(0) rotate(0);
+  }
+  50% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .learn-text,
+  .play-text {
+    font-size: 2.2rem;
+  }
+
+  .paper-plane {
+    width: 50px;
+  }
+
+  .kids-img {
+    width: 180px;
+  }
+}

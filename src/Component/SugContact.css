@@ -1,0 +1,84 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Poppins&family=Original+Surfer&display=swap');
+
+.footer-title {
+    font-family: 'Original Surfer', cursive;
+    font-size: 60px;
+    font-weight: 400;
+    color: #000000;
+    
+}
+
+.footer-subtext {
+    font-family: 'Outfit', sans-serif;
+    font-size: 24px;
+    margin-top: 10px;
+    margin-bottom: 110px;
+    color: #000000;
+}
+
+.footer-section-heading {
+    font-family: 'Outfit', sans-serif;
+    font-size: 40px;
+    margin-top: 98px;
+    color: #6D4DDF;
+    font-weight: 600;
+}
+
+.footer-desc-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    margin-top: 10px;
+    color: #000000;
+}
+
+.footer-contact {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    color: #000000;
+}
+
+.icon {
+    margin-right: 8px;
+    color: #6D4DDF;
+}
+
+/* Form Box */
+.form-box-footer {
+    background-color: #000000;
+    border-radius: 20px;
+    height: 550px;
+    padding: 2rem;
+    margin-bottom: 18px;
+}
+
+.form-heading {
+    font-family: 'Outfit', sans-serif;
+    font-size: 40px;
+    padding: 15px;
+    padding-bottom: 30px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.custom-input {
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 20px;
+}
+
+.submit-btn {
+    background-color: #6D4DDF;
+    color: white;
+    padding: 10px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    font-family: 'Outfit', sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #5a3fd0;
+    cursor: pointer;
+}

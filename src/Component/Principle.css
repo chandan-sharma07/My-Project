@@ -1,0 +1,23 @@
+.principal-section {
+    background-color: #ffffff;
+  }
+  
+  .principal-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: 6px solid #fec247; /* Yellow border */
+  }
+  
+  .principal-name {
+    color: #6d4ddf;
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
+  
+  .principal-message {
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.6;
+  }
+  
